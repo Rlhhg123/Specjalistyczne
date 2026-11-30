@@ -1,0 +1,54 @@
+header {
+    background-color: rgb(128, 128, 255);
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover, nav a.active{
+    color: rgb(255, 128, 0)
+}
+
+header img{
+    width: 80px;
+    height: 80px;
+    margin-left: 40px;
+}
+
+footer{
+    background-color: rgb(128, 128, 255);
+}
+
+main h1{
+    text-align: center;
+}
+
+main img{
+    width: 250px;
+    height: 200px;
+    display: flex;
+    margin-left: 80px;
+}
+
+.fiat126p{
+    height: 20%;
+    width: 60%;
+
+}
+
+main section{
+    display: flex;
+}
