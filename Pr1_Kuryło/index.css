@@ -1,3 +1,7 @@
+body{
+    margin: 0;
+}
+
 header {
     background-color: rgb(128, 128, 255);
     color: rgb(255, 255, 255);
@@ -5,10 +9,15 @@ header {
     justify-content: space-between;
 }
 
+main{
+    margin-left: 20px;
+}
+
 nav ul{
     list-style: none;
     display: flex;
     gap: 20px;
+    margin-right: 20px;
 }
 
 nav a{
@@ -43,12 +52,14 @@ main img{
     margin-left: 80px;
 }
 
-.fiat126p{
-    height: 20%;
-    width: 60%;
-
+.main{
+    display: flex;
 }
 
-main section{
-    display: flex;
+h2{
+    text-align: center;
+}
+
+#s1, #s2, #s3{
+    text-align: center;
 }
